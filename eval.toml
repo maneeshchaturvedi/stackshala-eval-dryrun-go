@@ -1,0 +1,11 @@
+[service]
+language = "go"
+health_path = "/healthz"
+ready_timeout_s = 15
+
+[nfrs]
+primary = "reliability"
+secondary = "security"
+idempotent_writes = true
+auth_model = "bearer_tenant"
+target_p99_ms = 250
